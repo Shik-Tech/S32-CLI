@@ -25,11 +25,11 @@ The script installs `s32` into `~/.local/bin` (macOS, Linux) or `%LOCALAPPDATA%\
 
 Each script is also a release asset, with its SHA-256 listed in `SHA256SUMS`. Read it before you run it if you prefer.
 
-On Linux the script asks before it installs the USB rule (it runs `sudo`) and needs `libusb-1.0` from your distribution (Debian / Ubuntu: `sudo apt-get install libusb-1.0-0`; Fedora: `sudo dnf install libusb1`). macOS and Windows need nothing else.
+On Linux the script asks before it installs the USB rule (it runs `sudo`) and needs `libusb-1.0` from your distribution (Debian / Ubuntu: `sudo apt-get install libusb-1.0-0`; Fedora: `sudo dnf install libusb1`). macOS needs version 11 or newer; macOS and Windows need nothing else.
 
 ### Manual install
 
-Pick the archive for your machine (`darwin-arm64`, `darwin-x64`, `linux-x64`, or `windows-x64`) from **Releases**. Each archive contains the `s32` binary (or `s32.exe` with its DLLs) and a short `INSTALL.txt`. On Linux, install `99-s32-editor.rules` from the tarball so `--usb` works without root (VID `0483`, PID `a56e`).
+Pick the archive for your machine (`darwin-arm64`, `darwin-x64`, `linux-x64`, or `windows-x64`) from **Releases**. Each archive contains the `s32` binary (or `s32.exe` with `libusb-1.0.dll`), its license files and a short `INSTALL.txt`. On Linux, install `99-s32-editor.rules` from the tarball so `--usb` works without root (VID `0483`, PID `a56e`).
 
 ```bash
 s32 --version
